@@ -1,1 +1,1 @@
-Welcome to the schedule wiki!
+Welcome to the C4 schedule!
